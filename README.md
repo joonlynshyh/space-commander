@@ -8,12 +8,11 @@ This is a top-down space shooting game built for browser.
 Control your fighter, defeat incoming enemies and survive the battle.
 
 ## Features
-- Runs directly in web browser, no downloads required
+- Runs directly in web browser, no downloads or installation required
 - Support for keyboard and touchscreen controls
 - Multiple enemy types
 - Score tracking system
 - Full archive of iterative development versions
-- Runs directly in web browser, no downloads or installation required
 - Full iterative version history archived in GitHub Releases, from early prototypes to v20.2
 - NOVA, a built-in AI voice assistant with randomized non-repeating voice announcements triggered by kill milestones
 - Siri-style liquid ripple visualization for NOVA, powered by Perlin Noise for fluid organic motion
